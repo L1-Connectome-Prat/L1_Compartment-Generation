@@ -1,0 +1,30 @@
+
+Analysis run on 2024-03-22-14-35-13
+
+to_prune : [1, 2, 3]
+
+Analysis run on 2024-03-22-14-36-43
+
+to_prune : [1, 2, 3]
+
+Error at : 2024-03-22-14-36-54
+	New root can not be <None>
+Analysis run on 2024-03-22-14-40-36
+
+to_prune : [1, 2, 3]
+
+Analysis run on 2024-03-22-14-43-15
+
+to_prune : (0, -1)
+
+Analysis run on 2024-03-22-14-45-06
+
+to_prune : (1, -1)
+
+Analysis run on 2024-03-22-14-47-00
+
+to_prune : slice(1, -1, None)
+
+Analysis run on 2024-03-22-14-48-20
+
+to_prune : slice(0, -1, None)
